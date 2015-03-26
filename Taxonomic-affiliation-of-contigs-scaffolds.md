@@ -4,6 +4,7 @@ Dependencies:
 * Prodigal-2.6.2
     
 Step by step:
+
     [mtop@albiorix hackathon]$ time prodigal -i 016-016536-data-polished_assembly.fasta -p meta
     -------------------------------------
     PRODIGAL v2.6.2 [February, 2015]         
