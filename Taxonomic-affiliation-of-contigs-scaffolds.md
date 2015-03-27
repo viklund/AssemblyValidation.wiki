@@ -1,4 +1,4 @@
-Just notes for now.
+This page only contains my random notes for now. Documentation will be improved when things start working. 
 
 Dependencies:
 * Prodigal-2.6.2
