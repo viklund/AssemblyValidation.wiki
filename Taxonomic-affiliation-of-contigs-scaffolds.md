@@ -21,3 +21,6 @@ Step by step:
     user    10m49.423s
     sys     0m0.424s
     [mtop@albiorix hackathon]$ 
+
+
+    [mtop@albiorix with_aa_output]$ time prodigal -i 016-016536-data-polished_assembly.fasta -p meta -o 016536_prodigal.out -a 016536.aa.fst
