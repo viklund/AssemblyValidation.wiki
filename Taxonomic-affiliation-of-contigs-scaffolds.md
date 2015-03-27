@@ -26,4 +26,4 @@ Step by step:
 Testing also with extracting the aa-sequences. 
 
 
-    [mtop@albiorix with_aa_output]$ time prodigal -i 016-016536-data-polished_assembly.fasta -p meta -o 016536_prodigal.out -a 016536.aa.fst
+    [mtop@albiorix with_aa_output]$ time prodigal -i unitig_0.fst -p meta -o unitig_0.out -a unitig_0.aa.fst
