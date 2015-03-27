@@ -33,3 +33,4 @@ Testing also with extracting the aa-sequences from a bacterial contig:
 
 
     [mtop@compute-0-8 with_aa_output]$ time prodigal -m -i homo_sapiens_Cr7_short.fst -p meta -o hs_aa.out -a hs.aa.fst
+    matsto@dna:~/project/BILS/hackathon/with_aa_output$ time blastp -query hs.aa.5-seq.fst -db /dbs/nr -out blastp.default.txt -num_threads 12 -outfmt '7 std qlen slen'
