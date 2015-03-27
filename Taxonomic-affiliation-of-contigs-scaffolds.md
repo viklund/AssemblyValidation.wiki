@@ -32,4 +32,4 @@ Testing also with extracting the aa-sequences from a bacterial contig:
 ... and a section of Homo sapiens chromosome 7:
 
 
-    [mtop@compute-0-8 with_aa_output]$ time prodigal -i homo_sapiens_Cr7_short.fst -p meta -o hs_aa.out -a hs.aa.fst
+    [mtop@compute-0-8 with_aa_output]$ time prodigal -m -i homo_sapiens_Cr7_short.fst -p meta -o hs_aa.out -a hs.aa.fst
